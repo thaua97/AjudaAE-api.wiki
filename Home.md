@@ -33,5 +33,7 @@ A Proposta do projeto é criar um sistema que serve para facilitar a interação
 <img src="https://i.imgur.com/LHElUlp.png" title="source: imgur.com" />
 
 
+
 <h3>Diagrama de Classe</h3>
-![Class_Diagram](/uploads/8ce74a3641755645b53b371d471dc2bb/Class_Diagram.png)
+
+<img src="https://i.imgur.com/Zd1kHSG.png" title="source: imgur.com" />
